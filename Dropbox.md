@@ -1,3 +1,5 @@
+# Dropbox Setup
+
 ```
 Dropbox -> Dropbox (Potential Energy Lab)
 DropboxPersonal -> Dropbox (Personal)/
