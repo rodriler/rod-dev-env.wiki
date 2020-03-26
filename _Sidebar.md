@@ -1,4 +1,4 @@
-## Useful
-* [Emacs](Emacs)
-* [Dropbox](Dropbox)
-* [Intellij IDEA](IDEA)
+# Useful
+- [[Emacs]]
+- [[Dropbox]]
+- [Intellij IDEA](IDEA)
